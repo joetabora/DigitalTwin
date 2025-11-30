@@ -1,0 +1,265 @@
+[
+  {
+    "key": "intro_1",
+    "question": "What's your ideal first date?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "intro_2",
+    "question": "What makes you laugh the hardest?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "personality_1",
+    "question": "How would your friends describe you in three words?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "personality_2",
+    "question": "What's your love language?",
+    "type": "multiselect",
+    "options": ["Words of Affirmation", "Quality Time", "Physical Touch", "Acts of Service", "Receiving Gifts"],
+    "spicy": false
+  },
+  {
+    "key": "personality_3",
+    "question": "Are you more of a planner or spontaneous?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "personality_4",
+    "question": "What's your communication style?",
+    "type": "multiselect",
+    "options": ["Direct and straightforward", "Thoughtful and detailed", "Playful and light", "Deep and meaningful"],
+    "spicy": false
+  },
+  {
+    "key": "lifestyle_1",
+    "question": "How do you like to spend your weekends?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "lifestyle_2",
+    "question": "What's your ideal Friday night?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "lifestyle_3",
+    "question": "Are you a morning person or night owl?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "lifestyle_4",
+    "question": "What's your favorite way to unwind?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_1",
+    "question": "What are you looking for in a relationship?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_2",
+    "question": "What's your dealbreaker?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_3",
+    "question": "How important is physical attraction to you?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_4",
+    "question": "What's your take on long-distance relationships?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_5",
+    "question": "How do you handle conflict in relationships?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_6",
+    "question": "What's your favorite thing about yourself?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_7",
+    "question": "What's something you're working on improving?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_8",
+    "question": "What makes you feel most loved?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_9",
+    "question": "How do you express affection?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "dating_10",
+    "question": "What's your idea of romance?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "values_1",
+    "question": "What values are most important to you?",
+    "type": "multiselect",
+    "options": ["Honesty", "Loyalty", "Adventure", "Stability", "Creativity", "Ambition", "Compassion", "Independence"],
+    "spicy": false
+  },
+  {
+    "key": "values_2",
+    "question": "What's something you're passionate about?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "values_3",
+    "question": "How do you define success?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "values_4",
+    "question": "What's your biggest fear?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "values_5",
+    "question": "What's your biggest dream?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "interests_1",
+    "question": "What are your hobbies?",
+    "type": "multiselect",
+    "options": ["Reading", "Traveling", "Cooking", "Sports", "Music", "Art", "Gaming", "Photography", "Hiking", "Dancing"],
+    "spicy": false
+  },
+  {
+    "key": "interests_2",
+    "question": "What's a skill you'd love to learn?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "interests_3",
+    "question": "What's your favorite way to stay active?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "interests_4",
+    "question": "What's your favorite cuisine?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "interests_5",
+    "question": "What's the best trip you've ever taken?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "humor_1",
+    "question": "What's your sense of humor like?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "humor_2",
+    "question": "What's the funniest thing that's happened to you recently?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "social_1",
+    "question": "How do you recharge?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "social_2",
+    "question": "Are you more introverted or extroverted?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "social_3",
+    "question": "What's your ideal social gathering?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "future_1",
+    "question": "Where do you see yourself in 5 years?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "future_2",
+    "question": "What's something you want to do before you're 30?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "future_3",
+    "question": "What's your ideal life partner like?",
+    "type": "text",
+    "spicy": false
+  },
+  {
+    "key": "spicy_1",
+    "question": "What's your biggest turn-on?",
+    "type": "text",
+    "spicy": true
+  },
+  {
+    "key": "spicy_2",
+    "question": "What's your biggest turn-off?",
+    "type": "text",
+    "spicy": true
+  },
+  {
+    "key": "spicy_3",
+    "question": "How important is physical intimacy to you?",
+    "type": "text",
+    "spicy": true
+  },
+  {
+    "key": "spicy_4",
+    "question": "What's your ideal intimate moment?",
+    "type": "text",
+    "spicy": true
+  },
+  {
+    "key": "spicy_5",
+    "question": "What's something intimate you'd love to try?",
+    "type": "text",
+    "spicy": true
+  }
+]
+
